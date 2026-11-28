@@ -9,6 +9,13 @@ export type WorkItem = {
 // Timeline, newest first.
 export const work: WorkItem[] = [
   {
+    company: "imperra",
+    role: "Cybersecurity Engineer",
+    period: "Jan–Apr 2027",
+    location: "toronto", // TODO: fill in city, or "remote"
+    summary: "incoming for the winter term.",
+  },
+  {
     company: "leapap",
     role: "Software Engineering Intern",
     period: "May–Aug 2026",
